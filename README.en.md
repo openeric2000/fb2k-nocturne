@@ -203,3 +203,4 @@ Give fb2k's "Activate now playing" a keyboard shortcut, and one key press select
 - The theme itself (ESLyric layout and settings file, album header page, settings files, default playlists, documentation): MIT License, see [LICENSE](LICENSE)
 - The bundled ESLyric lyric source scripts come from the official ESLyric script repository and have no license of their own; see [THIRD-PARTY-NOTICES.en.md](THIRD-PARTY-NOTICES.en.md) for their origin and details
 - The modified Columns UI and the other bundled components: see [THIRD-PARTY-NOTICES.en.md](THIRD-PARTY-NOTICES.en.md)
+- Source code (the versions shipped with v2.0): [columns_ui](https://github.com/openeric2000/columns_ui/tree/fb2k-nocturne-v2.0), [ui_helpers](https://github.com/openeric2000/ui_helpers/tree/fb2k-nocturne-v2.0), [album_list_panel](https://github.com/openeric2000/album_list_panel/tree/fb2k-nocturne-v2.0), [foo_queue_mirror](https://github.com/openeric2000/foo_queue_mirror/tree/v1.3.2)

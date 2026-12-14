@@ -219,3 +219,4 @@ ESLyric 的設定已經調好，隨主題一起安裝。播放時會先找你電
 - 主題本身（ESLyric 佈局與設定檔、專輯標頭網頁、設定檔、預設播放清單、說明文件）：MIT License，見 [LICENSE](LICENSE)
 - 隨包附上的 ESLyric 歌詞來源腳本，來自 ESLyric 官方腳本庫，作者沒有附授權條款，出處與說明見 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)
 - 修改版 Columns UI 與其他隨包附上的元件：見 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)
+- 原始碼（v2.0 附的版本）：[columns_ui](https://github.com/openeric2000/columns_ui/tree/fb2k-nocturne-v2.0)、[ui_helpers](https://github.com/openeric2000/ui_helpers/tree/fb2k-nocturne-v2.0)、[album_list_panel](https://github.com/openeric2000/album_list_panel/tree/fb2k-nocturne-v2.0)、[foo_queue_mirror](https://github.com/openeric2000/foo_queue_mirror/tree/v1.3.2)
