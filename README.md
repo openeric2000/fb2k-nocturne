@@ -8,7 +8,7 @@
 
 ![主畫面：資料夾樹、專輯標頭、播放清單與播放列](images/main-zh.png)
 
-下載：https://github.com/openeric2000/fb2k-nocturne/releases（建議用安裝程式 `Nocturne-Setup-v2.1.exe`；也可以下載 ZIP 手動裝）
+下載：https://github.com/openeric2000/fb2k-nocturne/releases (建議用安裝程式 `Nocturne-Setup-v2.1.exe`；也可以下載 ZIP 手動裝)
 
 建議裝在全新安裝的 fb2k 上。裝在已經在用的 fb2k 上，會覆蓋你的介面設定和字型；安裝程式會先自動備份，手動裝請自己先備份，詳見[「安裝」](#安裝)。
 
