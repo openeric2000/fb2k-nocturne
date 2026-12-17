@@ -59,11 +59,11 @@ Click "Collapse" above the folder tree to close one level; hold it to collapse e
 
 A track is logged once you have heard half of it or 4 minutes (play counts follow the same rule). Open it in your browser from the menu button at the top left → Nocturne → Open listening history. The history stays on your computer and is never uploaded; the history page only works with Nocturne.
 
+[Try it online](https://openeric2000.github.io/nocturne-stats-demo/) with the author's own history from this year.
+
 ![Menu button at the top left → Nocturne → Open listening history](images/listening-history-menu-en.png)
 
 ![The Overview page of the listening history](images/listening-history-en.png)
-
-[Try it online](https://openeric2000.github.io/nocturne-stats-demo/) with the author's own history from this year.
 
 ### Preferences page
 
