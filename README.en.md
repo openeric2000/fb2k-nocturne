@@ -2,13 +2,13 @@
 
 [繁體中文](https://github.com/openeric2000/fb2k-nocturne/blob/main/README.md) | **English**
 
-A dark, streaming-style theme for foobar2000 (fb2k below): an album header on top, underlined playlist tabs, and an expandable now playing view with lyrics.
+A dark, streaming-style theme for foobar2000 (fb2k below): an album header on top, underlined playlist tabs, an expandable now playing view with lyrics, and a history of what you listen to.
 
 Made for people who sort music into **folders**: the folder tree is on the left, and the album header shows the name, artist, year, track count and total length of whichever level you click.
 
 ![Main window: folder tree, album header, playlist and playback bar](images/main-en.png)
 
-Download: https://github.com/openeric2000/fb2k-nocturne/releases (the installer `Nocturne-Setup-v2.0.exe` is recommended; the ZIP is there for installing by hand)
+Download: https://github.com/openeric2000/fb2k-nocturne/releases (the installer `Nocturne-Setup-v2.1.exe` is recommended; the ZIP is there for installing by hand)
 
 A fresh fb2k install is recommended. Installing on an fb2k you already use overwrites your interface settings and fonts; the installer backs up first, and if you install by hand, back up yourself. See ["Installation"](#installation).
 
@@ -49,12 +49,29 @@ When a track is about to end, the next track appears at the bottom right of the 
 
 ![The Up Next card appears near the end of a track, counts down, and the next track starts](images/up-next-en.webp)
 
+### Go to the playing folder
+
+After browsing other folders, click "Go to Playing" above the folder tree to jump back to the playing track. It is also under View → Go to playing folder (you can give it a keyboard shortcut).
+### Collapse
+
+Click "Collapse" above the folder tree to close one level; hold it to collapse everything.
+### Listening history
+
+A track is logged once you have heard half of it or 4 minutes (play counts follow the same rule). Open it in your browser from the menu button at the top left → Nocturne → Open listening history. The history stays on your computer and is never uploaded; the history page only works with Nocturne.
+
+![The Overview page of the listening history](images/listening-history-en.png)
+
+[Try it online](https://openeric2000.github.io/nocturne-stats-demo/) with the author's own history from this year.
+
 ### Preferences page
 
 File → Preferences → Tools → Nocturne. Changes take effect immediately.
 
 ![The Now Playing View tab of the Nocturne preferences page](images/settings-en.png)
 
+### Update notice
+
+After fb2k starts, it checks GitHub for a newer version, at most once a day; when there is one, a red dot appears on the menu button at the top left. You can untick "Check for updates at startup" on the "About" tab of the preferences page.
 ## Requirements
 
 - Windows 10 or 11
@@ -68,12 +85,14 @@ The **profile folder** comes up often below: for the portable version it is the 
 
 ### With the installer (recommended)
 
-1. Download `Nocturne-Setup-v2.0.exe` from [Releases](https://github.com/openeric2000/fb2k-nocturne/releases) and double-click it.
+1. Download `Nocturne-Setup-v2.1.exe` from [Releases](https://github.com/openeric2000/fb2k-nocturne/releases) and double-click it.
 2. Pick the language and where fb2k is. If a component is missing, the installer lists its download page; once downloaded, come back and click "Install downloaded components". There is no need to open fb2k's Preferences.
 3. Before installing, it backs up the whole profile folder next to it (the folder name has the date and time). Your existing playlists are added after the theme's five.
 4. Open fb2k and choose **Columns UI** when asked for an interface. The first start takes longer while it builds the folder tree and caches.
 
-To remove it, run `Uninstall Nocturne.exe` in the profile folder (`Nocturne 解除安裝.exe` for the Chinese version). It puts back the files from before the install; playlists and lyrics added since then stay.
+To remove it, run `Uninstall Nocturne.exe` in the profile folder (`Nocturne 解除安裝.exe` for the Chinese version). It puts back the files from before the install; playlists, lyrics and listening history added since then stay.
+
+The album header keeps cover thumbnails in `nocturne-header-art` inside the profile folder (up to about 500 MB). Uninstalling leaves it in place; deleting it is fine, as fb2k makes them again while idle.
 
 The installer is not digitally signed, so Windows may stop it the first time:
 
@@ -101,7 +120,7 @@ The authors of these three components do not allow redistribution, so they are n
    |-----------|----------|----------|----------------|
    | ESLyric | Playback bar, now playing view, lyrics | https://github.com/ESLyric/release/releases | 1.0.7.0 (older versions do not work) |
    | WebView2 (foo_webview2) | Album header at the top | https://www.foobar2000.org/components/view/foo_webview2 | 0.3.29 |
-   | Playback Statistics (foo_playcount) | Plays column, "Recently Played" and "Not Played in 6 Months" playlists | https://www.foobar2000.org/components/view/foo_playcount | 3.1.11 |
+   | Playback Statistics (foo_playcount) | "Recently Played" and "Not Played in 6 Months" playlists; play counts continue from its existing counts | https://www.foobar2000.org/components/view/foo_playcount | 3.1.11 |
 
    If you already have ESLyric, check its version too: below 1.0.7.0, the icons in the playback bar show as empty boxes and there is no play button. Install the new version as in item 3.
 
@@ -127,7 +146,7 @@ File → Preferences → Media Library → click "Add..." and add your music fol
 
 ### Lyrics: where they come from, where they are saved, where to change settings
 
-The ESLyric settings are already tuned and installed with the theme. During playback ESLyric first looks for lyric files on your computer (in the song's folder, or in the `lyrics` folder inside the profile folder); only if nothing is found does it search NetEase Cloud Music, Kugou, QQ Music, NetEase English, LRCLIB, MiniLyrics and Musixmatch online. **Online searches send the song title and artist to those services**; how to turn them off is below.
+The ESLyric settings are already tuned and installed with the theme. During playback it first looks for lyric files on your computer with the theme's "Local lyrics (fast)" source (in the song's folder, or in the `lyrics` folder inside the profile folder); only if nothing is found does it search NetEase Cloud Music, Kugou, QQ Music, NetEase English, LRCLIB, MiniLyrics and Musixmatch online. **Online searches send the song title and artist to those services**; how to turn them off is below.
 
 Synced lyrics that are found are saved to the `lyrics` folder inside the profile folder:
 
@@ -136,7 +155,9 @@ Synced lyrics that are found are saved to the `lyrics` folder inside the profile
 
 Lyric settings are in File → Preferences → Tools → ESLyric:
 
-- No online searches: under "Lyric Options" turn off "Automatically search on playback start", or untick the sources you do not want under "Lyric Sources" (the built-in "Local File" source only reads lyric files on your computer).
+- No online searches: under "Lyric Options" turn off "Automatically search on playback start", or untick the sources you do not want under "Lyric Sources" ("Local lyrics (fast)" at the top only reads lyric files on your computer).
+
+The lyrics panel draws 120 frames per second by default, so lines scroll smoothly. If it feels heavy, right-click the lyrics → Panel Options... → Advanced → "Frame rate:" and lower the number.
 
 ## Installing on a foobar2000 you already use
 
@@ -159,7 +180,7 @@ Your current interface settings are replaced with the theme's. The installer bac
 ### What is not affected
 
 - fb2k's own settings: output device, media library folders, keyboard shortcuts, DSP and so on.
-- Your media library and play counts.
+- Your media library, play counts and listening history.
 - The lyric files you have already saved.
 - The settings of other components.
 
@@ -200,7 +221,7 @@ Give fb2k's "Activate now playing" a keyboard shortcut, and one key press select
 
 ## License
 
-- The theme itself (ESLyric layout and settings file, album header page, settings files, default playlists, documentation): MIT License, see [LICENSE](LICENSE)
+- The theme itself (ESLyric layout and settings file, album header and listening history pages, settings files, default playlists, documentation): MIT License, see [LICENSE](LICENSE)
 - The bundled ESLyric lyric source scripts come from the official ESLyric script repository and have no license of their own; see [THIRD-PARTY-NOTICES.en.md](THIRD-PARTY-NOTICES.en.md) for their origin and details
 - The modified Columns UI and the other bundled components: see [THIRD-PARTY-NOTICES.en.md](THIRD-PARTY-NOTICES.en.md)
-- Source code (the versions shipped with v2.0): [columns_ui](https://github.com/openeric2000/columns_ui/tree/fb2k-nocturne-v2.0), [ui_helpers](https://github.com/openeric2000/ui_helpers/tree/fb2k-nocturne-v2.0), [album_list_panel](https://github.com/openeric2000/album_list_panel/tree/fb2k-nocturne-v2.0), [foo_queue_mirror](https://github.com/openeric2000/foo_queue_mirror/tree/v1.3.2)
+- Source code (the versions shipped with v2.1): [columns_ui](https://github.com/openeric2000/columns_ui/tree/fb2k-nocturne-v2.1) (includes foo_local_lyrics), [ui_helpers](https://github.com/openeric2000/ui_helpers/tree/fb2k-nocturne-v2.1), [album_list_panel](https://github.com/openeric2000/album_list_panel/tree/fb2k-nocturne-v2.1), [foo_queue_mirror](https://github.com/openeric2000/foo_queue_mirror/tree/v1.3.3)

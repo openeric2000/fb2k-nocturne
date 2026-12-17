@@ -2,13 +2,13 @@
 
 **繁體中文** | [English](https://github.com/openeric2000/fb2k-nocturne/blob/main/README.en.md)
 
-深色、串流平台風格的 foobar2000（下稱 fb2k）主題：上方專輯標頭、底線式分頁、展開播放頁與歌詞。
+深色、串流平台風格的 foobar2000（下稱 fb2k）主題：上方專輯標頭、底線式分頁、展開播放頁與歌詞，還會記下你的聆聽紀錄。
 
 給照**資料夾**整理音樂的人用：左邊是資料夾樹，點到哪一層，上方標頭就顯示那一層的名稱、歌手、年份、曲數和總長。
 
 ![主畫面：資料夾樹、專輯標頭、播放清單與播放列](images/main-zh.png)
 
-下載：https://github.com/openeric2000/fb2k-nocturne/releases（建議用安裝程式 `Nocturne-Setup-v2.0.exe`；也可以下載 ZIP 手動裝）
+下載：https://github.com/openeric2000/fb2k-nocturne/releases（建議用安裝程式 `Nocturne-Setup-v2.1.exe`；也可以下載 ZIP 手動裝）
 
 建議裝在全新安裝的 fb2k 上。裝在已經在用的 fb2k 上，會覆蓋你的介面設定和字型；安裝程式會先自動備份，手動裝請自己先備份，詳見[「安裝」](#安裝)。
 
@@ -47,12 +47,29 @@
 
 ![歌曲結束前出現提示，倒數後換歌](images/up-next-zh.webp)
 
+### 回到正在播放的資料夾
+
+逛到別的資料夾後，按資料夾樹上方的「正在播放」就回到正在播的那首。也可以用 View → 回到正在播放的資料夾（能綁快捷鍵）。
+### 收合
+
+資料夾樹上方的「收合」按一下收起一層，按住全部收合。
+### 聆聽紀錄
+
+每首歌聽到一半或滿 4 分鐘記一次（播放次數也照這個算），從左上角的選單按鈕 → Nocturne → 開啟聆聽紀錄，用瀏覽器看。紀錄只存在本機，不會上傳；紀錄頁只能搭配 Nocturne 使用。
+
+![聆聽紀錄的總覽頁](images/listening-history-zh.png)
+
+[線上 Demo](https://openeric2000.github.io/nocturne-stats-demo/)，裡面是作者今年的紀錄。
+
 ### 設定頁
 
 在 File → Preferences → Tools → Nocturne，改了立刻生效。
 
 ![Nocturne 設定頁的展開頁分頁](images/settings-zh.png)
 
+### 有新版時提醒
+
+fb2k 開啟後會向 GitHub 查有沒有新版，一天最多一次；有新版時左上角的選單按鈕亮紅點。可以在設定頁「關於」分頁取消「啟動時檢查更新」。
 ## 需求
 
 - Windows 10 或 11
@@ -65,12 +82,14 @@
 
 ### 用安裝程式（建議）
 
-1. 從 [Releases](https://github.com/openeric2000/fb2k-nocturne/releases) 下載 `Nocturne-Setup-v2.0.exe`，雙擊執行。
+1. 從 [Releases](https://github.com/openeric2000/fb2k-nocturne/releases) 下載 `Nocturne-Setup-v2.1.exe`，雙擊執行。
 2. 照畫面選語言、選 fb2k 的位置。檢查時缺元件的話，安裝程式會列出下載頁；下載好之後回到安裝程式按「安裝下載好的元件」，不用自己開 fb2k 的設定頁。
 3. 按「安裝」前，安裝程式會把整個設定資料夾備份到旁邊（資料夾名稱帶日期時間）。原本的播放清單會接在主題的五個清單後面。
 4. 裝好後打開 fb2k，跳出選介面的視窗時選 **Columns UI**。第一次打開要建資料夾樹和快取，會比較久。
 
-想移除時，執行設定資料夾裡的 `Nocturne 解除安裝.exe`（英文版是 `Uninstall Nocturne.exe`），會換回安裝前的檔案；安裝後新建的清單和歌詞會留著。
+想移除時，執行設定資料夾裡的 `Nocturne 解除安裝.exe`（英文版是 `Uninstall Nocturne.exe`），會換回安裝前的檔案；安裝後新建的清單、歌詞和聆聽紀錄會留著。
+
+專輯標頭的封面縮圖存在設定資料夾的 `nocturne-header-art`（最多約 500 MB），解除安裝不會刪；自己刪掉也沒關係，fb2k 會在閒置時重做。
 
 安裝程式沒有數位簽章，第一次執行時 Windows 可能會擋：
 
@@ -98,7 +117,7 @@
    |------|----------------|------|--------------|
    | ESLyric | 播放列、展開播放頁、歌詞 | https://github.com/ESLyric/release/releases | 1.0.7.0（舊版不行） |
    | WebView2（foo_webview2） | 上方的專輯標頭 | https://www.foobar2000.org/components/view/foo_webview2 | 0.3.29 |
-   | Playback Statistics（foo_playcount） | 播放次數欄、「近期播放」「近半年未聽」清單 | https://www.foobar2000.org/components/view/foo_playcount | 3.1.11 |
+   | Playback Statistics（foo_playcount） | 「近期播放」「近半年未聽」清單；播放次數從它原本的次數接著算 | https://www.foobar2000.org/components/view/foo_playcount | 3.1.11 |
 
    已經裝過 ESLyric 的人也要確認版本：低於 1.0.7.0 的話，播放列的圖示會變成方框、沒有播放鈕，請照下面第 3 步裝新版。
 
@@ -124,7 +143,7 @@ File → Preferences → Media Library → 按「Add...」加入你的音樂資�
 
 ### 歌詞：怎麼找、存在哪裡、設定在哪
 
-ESLyric 的設定已經調好，隨主題一起安裝。播放時會先找你電腦裡的歌詞檔（跟歌曲同一個資料夾，或設定資料夾裡的 `lyrics` 資料夾），找不到才連線到網易雲音樂、酷狗音樂、QQ 音樂、NetEase English、LRCLIB、MiniLyrics、Musixmatch 搜尋。**連線搜尋時會把歌名與歌手送到這些服務**，不想連線的做法在下面。
+ESLyric 的設定已經調好，隨主題一起安裝。播放時會先用主題附的「本機歌詞（快速）」找你電腦裡的歌詞檔（跟歌曲同一個資料夾，或設定資料夾裡的 `lyrics` 資料夾），找不到才連線到網易雲音樂、酷狗音樂、QQ 音樂、NetEase English、LRCLIB、MiniLyrics、Musixmatch 搜尋。**連線搜尋時會把歌名與歌手送到這些服務**，不想連線的做法在下面。
 
 找到的同步歌詞自動存在設定資料夾裡的 `lyrics` 資料夾：
 
@@ -133,8 +152,10 @@ ESLyric 的設定已經調好，隨主題一起安裝。播放時會先找你電
 
 歌詞設定在 File → Preferences → Tools → ESLyric：
 
-- 不想連線搜尋：「歌詞選項」取消「曲目開始播放時自動搜尋歌詞」；或到「歌詞來源」取消不要的來源（內建的「本機檔案」只讀你電腦裡的歌詞檔）。
+- 不想連線搜尋：「歌詞選項」取消「曲目開始播放時自動搜尋歌詞」；或到「歌詞來源」取消不要的來源（排第一的「本機歌詞（快速）」只讀你電腦裡的歌詞檔）。
 - 想把歌詞存到別的資料夾：見[「小技巧」](#把歌詞改存到其他資料夾)。
+
+歌詞面板預設每秒畫 120 格，換行比較順。覺得吃資源的話，在歌詞上按右鍵 → 面板參數選項... → 進階 → 渲染幀率，把數字調低。
 
 ## 裝在已經在用的 foobar2000 上
 
@@ -157,7 +178,7 @@ ESLyric 的設定已經調好，隨主題一起安裝。播放時會先找你電
 ### 不會受影響的
 
 - fb2k 本身的設定：輸出裝置、媒體庫資料夾、快捷鍵、DSP 等。
-- 媒體庫和播放次數紀錄。
+- 媒體庫、播放次數和聆聽紀錄。
 - 已經存好的歌詞檔案。
 - 其他元件的設定。
 
@@ -216,7 +237,7 @@ ESLyric 的設定已經調好，隨主題一起安裝。播放時會先找你電
 
 ## 授權
 
-- 主題本身（ESLyric 佈局與設定檔、專輯標頭網頁、設定檔、預設播放清單、說明文件）：MIT License，見 [LICENSE](LICENSE)
+- 主題本身（ESLyric 佈局與設定檔、專輯標頭與聆聽紀錄網頁、設定檔、預設播放清單、說明文件）：MIT License，見 [LICENSE](LICENSE)
 - 隨包附上的 ESLyric 歌詞來源腳本，來自 ESLyric 官方腳本庫，作者沒有附授權條款，出處與說明見 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)
 - 修改版 Columns UI 與其他隨包附上的元件：見 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)
-- 原始碼（v2.0 附的版本）：[columns_ui](https://github.com/openeric2000/columns_ui/tree/fb2k-nocturne-v2.0)、[ui_helpers](https://github.com/openeric2000/ui_helpers/tree/fb2k-nocturne-v2.0)、[album_list_panel](https://github.com/openeric2000/album_list_panel/tree/fb2k-nocturne-v2.0)、[foo_queue_mirror](https://github.com/openeric2000/foo_queue_mirror/tree/v1.3.2)
+- 原始碼（v2.1 附的版本）：[columns_ui](https://github.com/openeric2000/columns_ui/tree/fb2k-nocturne-v2.1)（含 foo_local_lyrics）、[ui_helpers](https://github.com/openeric2000/ui_helpers/tree/fb2k-nocturne-v2.1)、[album_list_panel](https://github.com/openeric2000/album_list_panel/tree/fb2k-nocturne-v2.1)、[foo_queue_mirror](https://github.com/openeric2000/foo_queue_mirror/tree/v1.3.3)
