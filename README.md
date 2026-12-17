@@ -57,6 +57,8 @@
 
 每首歌聽到一半或滿 4 分鐘記一次（播放次數也照這個算），從左上角的選單按鈕 → Nocturne → 開啟聆聽紀錄，用瀏覽器看。紀錄只存在本機，不會上傳；紀錄頁只能搭配 Nocturne 使用。
 
+![左上角選單按鈕 → Nocturne → 開啟聆聽紀錄](images/listening-history-menu-zh.png)
+
 ![聆聽紀錄的總覽頁](images/listening-history-zh.png)
 
 [線上 Demo](https://openeric2000.github.io/nocturne-stats-demo/)，裡面是作者今年的紀錄。
